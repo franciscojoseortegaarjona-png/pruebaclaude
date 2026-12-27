@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-12-26T12:47:24.276376+00:00",
+  "actualizado": "2026-12-27T12:58:20.583905+00:00",
   "noticias": [
+    {
+      "titulo": "La calefacción dispara la factura eléctrica en Navidad hasta un 54%",
+      "url": "https://elperiodicodelaenergia.com/la-calefaccion-y-no-las-luces-dispara-la-factura-electrica-en-navidad-el-consumo-sube-hasta-un-54-en-diciembre/",
+      "fuente": "El Periódico de la Energía",
+      "fecha": "2026-12-27T11:03:00+00:00"
+    },
     {
       "titulo": "¿Qué políticas energéticas impulsan los liderazgos emergentes en el Partido Demócrata de EEUU?",
       "url": "https://elperiodicodelaenergia.com/que-politicas-energeticas-impulsan-los-liderazgos-emergentes-en-el-partido-democrata-de-eeuu/",
@@ -10,12 +16,6 @@
     {
       "titulo": "EEUU podrá vetar equipos eléctricos de países adversarios en su red por motivos de seguridad nacional",
       "url": "https://elperiodicodelaenergia.com/eeuu-podra-vetar-equipos-electricos-de-paises-adversarios-en-su-red-por-motivos-de-seguridad-nacional/",
-      "fuente": "El Periódico de la Energía",
-      "fecha": "2026-12-25T23:30:00+00:00"
-    },
-    {
-      "titulo": "Un satélite de la NASA detecta que la central de gas del mayor centro de datos de IA de EEUU emite 19 veces más NOx de lo permitido",
-      "url": "https://elperiodicodelaenergia.com/un-satelite-de-la-nasa-detecta-que-la-central-de-gas-del-mayor-centro-de-datos-de-ia-de-eeuu-emite-19-veces-mas-nox-de-lo-permitido/",
       "fuente": "El Periódico de la Energía",
       "fecha": "2026-12-25T23:30:00+00:00"
     }
